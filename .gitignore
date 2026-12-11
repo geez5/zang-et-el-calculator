@@ -1,0 +1,19 @@
+# Environment variables / API keys
+.env
+.env.*
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Uncomment to ignore generated CSV outputs
+# *.csv
